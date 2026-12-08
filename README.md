@@ -61,3 +61,12 @@ GitHub Actions runs the API regression tests, builds the Docker image with a
 synthetic bundle, and smoke-tests `/health` and `/predict`. The evaluated
 workload image was pushed to Azure Container Registry, deployed by digest to
 Azure Container Apps, and verified against the live endpoint.
+
+## Original project scripts
+
+- `p1.py` and `p3.py` cover dataset inspection and exploratory plots.
+- `p6.py` and `p7.py` contain the original XGBoost and LSTM experiments.
+- `p8.py` compares the original experiments, and `p9.py` is the original command-line predictor.
+- For the evaluation used by the Azure API, follow the commands in
+  **Reproduce the workload evaluation**. The original scripts use the
+  `C:\CCDL` layout and earlier experiment outputs.
