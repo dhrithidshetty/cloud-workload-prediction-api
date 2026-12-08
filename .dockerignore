@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!api/
+!api/api.py
+!api/requirements.txt
+!models/
+!models/workload_bundle.joblib

@@ -1,0 +1,7 @@
+Target,Model,MAE_pp,RMSE_pp,R2,MAE_gain_vs_mean_pp
+CPU_Utilization,Random forest,0.89688967,2.35624143,0.98451714,14.80834901
+CPU_Utilization,Ridge,14.81564016,18.15821125,0.08048741,0.88959853
+CPU_Utilization,Historical mean,15.70523869,18.95467553,-0.00194587,0.00000000
+Memory_Utilization,Historical mean,3.68964118,4.29200065,-0.00106241,0.00000000
+Memory_Utilization,Ridge,3.73720258,4.36442264,-0.03513072,-0.04756140
+Memory_Utilization,Random forest,3.78353372,4.42951201,-0.06623606,-0.09389254

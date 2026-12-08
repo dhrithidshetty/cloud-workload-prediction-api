@@ -1,0 +1,4 @@
+Target,Model,Role,MAE_pp,RMSE_pp,R2
+CPU_Utilization,Random forest,Selected on validation,0.88122370,2.38307756,0.98347094
+CPU_Utilization,Historical mean,Reference baseline,14.96461325,18.57339177,-0.00404759
+Memory_Utilization,Historical mean,Selected on validation,3.75206651,4.30461192,-0.00976887
